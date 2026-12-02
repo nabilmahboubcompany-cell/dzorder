@@ -1,0 +1,73 @@
+{
+  "name": "CustomPlanRequest",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "store_name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "orders_per_month": {
+      "type": "number",
+      "default": 0
+    },
+    "team_size": {
+      "type": "number",
+      "default": 0
+    },
+    "needs": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "default": "new",
+      "enum": [
+        "new",
+        "contacted",
+        "closed"
+      ],
+      "enumColors": [
+        "blue",
+        "yellow",
+        "green"
+      ]
+    },
+    "admin_note": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name",
+    "store_name",
+    "needs"
+  ],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

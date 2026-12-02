@@ -1,0 +1,322 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "short_description": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "image_alts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "video_url": {
+      "type": "string"
+    },
+    "brand": {
+      "type": "string"
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "custom_fields": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "price": {
+      "type": "number"
+    },
+    "compare_at_price": {
+      "type": "number",
+      "default": 0
+    },
+    "wholesale_price": {
+      "type": "number",
+      "default": 0
+    },
+    "quantity_prices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "min_quantity": {
+            "type": "number"
+          },
+          "price": {
+            "type": "number"
+          },
+          "label": {
+            "type": "string"
+          },
+          "badge": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "savings": {
+            "type": "number",
+            "default": 0
+          },
+          "bundle_items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "product_id": {
+                  "type": "string"
+                },
+                "product_name": {
+                  "type": "string"
+                },
+                "quantity": {
+                  "type": "number",
+                  "default": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "free_delivery": {
+      "type": "boolean",
+      "default": false
+    },
+    "coupon_code": {
+      "type": "string"
+    },
+    "max_quantity_per_order": {
+      "type": "number",
+      "default": 0
+    },
+    "follow_store_settings": {
+      "type": "boolean",
+      "default": true
+    },
+    "cost_price": {
+      "type": "number",
+      "rls": {
+        "read": {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        "write": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "sku": {
+      "type": "string"
+    },
+    "barcode": {
+      "type": "string"
+    },
+    "category_id": {
+      "type": "string"
+    },
+    "category_name": {
+      "type": "string"
+    },
+    "groups": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "track_inventory": {
+      "type": "boolean",
+      "default": true
+    },
+    "stock_quantity": {
+      "type": "number",
+      "default": 0
+    },
+    "low_stock_threshold": {
+      "type": "number",
+      "default": 0
+    },
+    "hide_when_out_of_stock": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    },
+    "publish_status": {
+      "type": "string",
+      "default": "published",
+      "enum": [
+        "draft",
+        "published",
+        "scheduled"
+      ],
+      "enumColors": [
+        "gray",
+        "green",
+        "yellow"
+      ]
+    },
+    "publish_at": {
+      "type": "string"
+    },
+    "has_variants": {
+      "type": "boolean",
+      "default": false
+    },
+    "sizes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "colors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "weights": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "weight_grams": {
+      "type": "number",
+      "default": 0
+    },
+    "dimensions": {
+      "type": "object",
+      "properties": {
+        "length_cm": {
+          "type": "number",
+          "default": 0
+        },
+        "width_cm": {
+          "type": "number",
+          "default": 0
+        },
+        "height_cm": {
+          "type": "number",
+          "default": 0
+        }
+      }
+    },
+    "excluded_wilayas": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "custom_delivery_fee": {
+      "type": "number",
+      "default": 0
+    },
+    "seo_title": {
+      "type": "string"
+    },
+    "seo_description": {
+      "type": "string"
+    },
+    "share_image": {
+      "type": "string"
+    },
+    "sold_count": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "store_id",
+    "name",
+    "price"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "data.store_id": "{{user.data.store_id}}"
+    },
+    "update": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

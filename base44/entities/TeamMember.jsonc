@@ -1,0 +1,122 @@
+{
+  "name": "TeamMember",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "full_name": {
+      "type": "string"
+    },
+    "department": {
+      "type": "string",
+      "default": "orders_confirmation"
+    },
+    "role": {
+      "type": "string",
+      "default": "order_operator",
+      "enum": [
+        "manager",
+        "confirm_agent",
+        "delivery_agent",
+        "accountant",
+        "marketer",
+        "order_operator",
+        "inventory_manager",
+        "finance_viewer"
+      ],
+      "enumColors": [
+        "purple",
+        "blue",
+        "yellow",
+        "green",
+        "pink",
+        "blue",
+        "green",
+        "gray"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "default": "invited",
+      "enum": [
+        "invited",
+        "active",
+        "suspended"
+      ],
+      "enumColors": [
+        "yellow",
+        "green",
+        "gray"
+      ]
+    },
+    "user_id": {
+      "type": "string"
+    },
+    "permissions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "permissions_customized": {
+      "type": "boolean",
+      "default": false
+    },
+    "invited_by_email": {
+      "type": "string"
+    },
+    "invited_at": {
+      "type": "string"
+    },
+    "joined_at": {
+      "type": "string"
+    },
+    "invite_token": {
+      "type": "string"
+    },
+    "invite_expires_at": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "store_id",
+    "email",
+    "role"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

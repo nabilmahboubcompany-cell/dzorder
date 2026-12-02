@@ -1,0 +1,99 @@
+{
+  "name": "TemplatePreset",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "surface": {
+      "type": "string",
+      "default": "home",
+      "enum": [
+        "home",
+        "product",
+        "landing"
+      ],
+      "enumColors": [
+        "green",
+        "blue",
+        "purple"
+      ]
+    },
+    "sections_count": {
+      "type": "number",
+      "default": 0
+    },
+    "document": {
+      "type": "object"
+    },
+    "tokens": {
+      "type": "object"
+    },
+    "created_by_name": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "default": "custom",
+      "enum": [
+        "custom",
+        "imported"
+      ],
+      "enumColors": [
+        "green",
+        "blue"
+      ]
+    }
+  },
+  "required": [
+    "store_id",
+    "name"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "data.store_id": "{{user.data.store_id}}"
+    },
+    "update": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "name": "Expense",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "default": "other",
+      "enum": [
+        "ads",
+        "delivery",
+        "product_cost",
+        "other"
+      ],
+      "enumColors": [
+        "purple",
+        "blue",
+        "yellow",
+        "gray"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "amount": {
+      "type": "number"
+    },
+    "expense_date": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "order_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "store_id",
+    "title",
+    "amount"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "data.store_id": "{{user.data.store_id}}"
+    },
+    "update": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

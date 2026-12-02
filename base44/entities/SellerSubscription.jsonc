@@ -1,0 +1,106 @@
+{
+  "name": "SellerSubscription",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "plan_id": {
+      "type": "string"
+    },
+    "plan_name": {
+      "type": "string"
+    },
+    "requested_plan_id": {
+      "type": "string"
+    },
+    "requested_plan_name": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "default": "trial",
+      "enum": [
+        "trial",
+        "active",
+        "pending",
+        "expired",
+        "cancelled"
+      ],
+      "enumColors": [
+        "blue",
+        "green",
+        "yellow",
+        "red",
+        "gray"
+      ]
+    },
+    "trial_ends_at": {
+      "type": "string"
+    },
+    "current_period_end": {
+      "type": "string"
+    },
+    "cancel_at_period_end": {
+      "type": "boolean",
+      "default": false
+    },
+    "cancelled_at": {
+      "type": "string"
+    },
+    "renewal_reminder_at": {
+      "type": "string"
+    },
+    "billing_cycle": {
+      "type": "string",
+      "enum": [
+        "trial",
+        "monthly",
+        "yearly"
+      ]
+    },
+    "period_months": {
+      "type": "number",
+      "default": 0
+    },
+    "orders_used": {
+      "type": "number",
+      "default": 0
+    },
+    "orders_period_start": {
+      "type": "string"
+    },
+    "amount_due": {
+      "type": "number",
+      "default": 0
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "store_id"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "name": "LedgerEntry",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "direction": {
+      "type": "string",
+      "default": "expense",
+      "enum": [
+        "income",
+        "expense"
+      ],
+      "enumColors": [
+        "green",
+        "red"
+      ]
+    },
+    "category": {
+      "type": "string",
+      "default": "other",
+      "enum": [
+        "order_revenue",
+        "delivery_collection",
+        "refund",
+        "product_cost",
+        "delivery_fee",
+        "ads",
+        "operating",
+        "other"
+      ],
+      "enumColors": [
+        "green",
+        "green",
+        "yellow",
+        "red",
+        "red",
+        "purple",
+        "blue",
+        "gray"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "amount": {
+      "type": "number"
+    },
+    "entry_date": {
+      "type": "string"
+    },
+    "payment_method": {
+      "type": "string",
+      "default": "cash",
+      "enum": [
+        "cash",
+        "cod",
+        "ccp",
+        "baridimob",
+        "transfer"
+      ],
+      "enumColors": [
+        "gray",
+        "blue",
+        "green",
+        "purple",
+        "yellow"
+      ]
+    },
+    "reference": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "order_id": {
+      "type": "string"
+    },
+    "shipment_id": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "default": "manual",
+      "enum": [
+        "manual",
+        "order_delivered",
+        "delivery_payout",
+        "pos_sale"
+      ],
+      "enumColors": [
+        "gray",
+        "green",
+        "blue",
+        "purple"
+      ]
+    },
+    "settled": {
+      "type": "boolean",
+      "default": true
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "store_id",
+    "direction",
+    "amount",
+    "title"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

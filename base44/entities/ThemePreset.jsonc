@@ -1,0 +1,90 @@
+{
+  "name": "ThemePreset",
+  "type": "object",
+  "properties": {
+    "slug": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "mood": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "cover_url": {
+      "type": "string"
+    },
+    "tone": {
+      "type": "string",
+      "default": "light",
+      "enum": [
+        "light",
+        "dark"
+      ],
+      "enumColors": [
+        "gray",
+        "blue"
+      ]
+    },
+    "style": {
+      "type": "string",
+      "default": "modern",
+      "enum": [
+        "modern",
+        "classic"
+      ],
+      "enumColors": [
+        "green",
+        "yellow"
+      ]
+    },
+    "palette": {
+      "type": "object"
+    },
+    "fonts": {
+      "type": "object"
+    },
+    "chrome": {
+      "type": "object"
+    },
+    "layout": {
+      "type": "object"
+    },
+    "hero": {
+      "type": "object"
+    },
+    "sort_order": {
+      "type": "number",
+      "default": 0
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "slug",
+    "name"
+  ],
+  "rls": {
+    "read": {},
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

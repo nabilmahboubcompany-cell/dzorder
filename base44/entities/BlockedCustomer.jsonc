@@ -1,0 +1,69 @@
+{
+  "name": "BlockedCustomer",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "customer_name": {
+      "type": "string"
+    },
+    "reason": {
+      "type": "string"
+    },
+    "blocked_by": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "store_id",
+    "phone"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "data.store_id": "{{user.data.store_id}}"
+    },
+    "update": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

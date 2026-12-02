@@ -1,0 +1,67 @@
+{
+  "name": "OrderStatusTag",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "order_id": {
+      "type": "string"
+    },
+    "status_id": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    },
+    "color": {
+      "type": "string",
+      "default": "gray"
+    }
+  },
+  "required": [
+    "store_id",
+    "order_id"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "data.store_id": "{{user.data.store_id}}"
+    },
+    "update": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

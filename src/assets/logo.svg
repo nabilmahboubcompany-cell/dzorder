@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="DzOrder">
+  <defs>
+    <linearGradient id="dzg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12A87A"/>
+      <stop offset="1" stop-color="#046A52"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#dzg)"/>
+  <path d="M17 23.5h30l-2.7 25.2a4.4 4.4 0 0 1-4.4 3.9H24.1a4.4 4.4 0 0 1-4.4-3.9L17 23.5Z" fill="#FFFFFF"/>
+  <path d="M24.8 25.5v-4.6a7.2 7.2 0 0 1 14.4 0v4.6" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M25.6 37.6l4.6 4.6 8.6-9.6" fill="none" stroke="#059669" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

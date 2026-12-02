@@ -1,0 +1,253 @@
+// Store templates. Ten art directions, built natively for DzOrder's storefront.
+// Each one is a different structure (hero, card, header, radius, type), not a
+// recolour of the same page. A template only supplies defaults; the merchant
+// can override colors, font and card layout afterwards.
+export const STORE_TEMPLATES = [
+  {
+    value: "atelier",
+    label: "Atelier",
+    origin: "احترافي · أزياء ومجوهرات",
+    description:
+      "هوية بوتيك راقية: عنوان بكلمات متباعدة، صورة طويلة بإطار شعري، وبطاقات بلا حدود مع أسعار تفصلها خطوط رفيعة.",
+    hero: "luxe",
+    card: "editorial",
+    header: "centered",
+    radius: "sharp",
+    layout: "grid",
+    font: "readex",
+    colors: { primary: "#1C1B19", secondary: "#8A7355", background: "#FAF8F4" },
+  },
+  {
+    value: "mono",
+    label: "Mono",
+    origin: "احترافي · بساطة مطلقة",
+    description:
+      "قالب سويسري نظيف: مساحة بيضاء واسعة، عنوان خفيف كبير، خطوط شعرية بدل الأزرار الملوّنة، وبطاقات مسطّحة.",
+    hero: "minimal",
+    card: "plain",
+    header: "classic",
+    radius: "sharp",
+    layout: "grid",
+    font: "plex",
+    colors: { primary: "#111111", secondary: "#4B4B4B", background: "#FFFFFF" },
+  },
+  {
+    value: "nova",
+    label: "Nova",
+    origin: "احترافي · إلكترونيات وتقنية",
+    description:
+      "هيدر داكن بشبكة تقنية، شارات ثقة وأرقام واضحة، وبطاقات بيضاء بحدود ناعمة. مناسب للهواتف والإكسسوارات.",
+    hero: "tech",
+    card: "bordered",
+    header: "classic",
+    radius: "soft",
+    layout: "grid",
+    font: "tajawal",
+    colors: { primary: "#2563EB", secondary: "#0B1220", background: "#F5F7FA" },
+  },
+  {
+    value: "bloom",
+    label: "Bloom",
+    origin: "احترافي · تجميل وعناية",
+    description:
+      "زوايا دائرية كبيرة، صورة بجانب النص، وبطاقات بصور تمتلئ بالاسم والسعر. مناسب للعطور ومستحضرات التجميل.",
+    hero: "split",
+    card: "overlay",
+    header: "compact",
+    radius: "round",
+    layout: "grid",
+    font: "cairo",
+    colors: { primary: "#DB2777", secondary: "#831843", background: "#FFF5F8" },
+  },
+  {
+    value: "souq",
+    label: "Souq",
+    origin: "احترافي · مواد غذائية ويومية",
+    description:
+      "شريط علوي ملوّن، بانر عريض ولوحة تعريف جانبية، وبطاقات مربّعة مبطّنة داخل إطار — أسرع في القراءة والطلب.",
+    hero: "market",
+    card: "tile",
+    header: "compact",
+    radius: "soft",
+    layout: "grid",
+    font: "cairo",
+    colors: { primary: "#16A34A", secondary: "#14532D", background: "#FFFFFF" },
+  },
+  {
+    value: "pop",
+    label: "Pop",
+    origin: "احترافي · أطفال وهدايا",
+    description:
+      "مربّعات لونية مرحة في الواجهة، خطوط عريضة، وبطاقات مرتّبة بمنتصف الصفحة. مناسب للألعاب والهدايا.",
+    hero: "mosaic",
+    card: "tile",
+    header: "centered",
+    radius: "round",
+    layout: "grid",
+    font: "readex",
+    colors: { primary: "#F59E0B", secondary: "#1E3A8A", background: "#FFFBF0" },
+  },
+  {
+    value: "craft",
+    label: "Craft",
+    origin: "احترافي · منتجات يدوية",
+    description:
+      "دافئ وحرفي: عنوان مركزي، بانر عريض، وبطاقات بحدود هادئة. مناسب للمنتجات اليدوية والأغذية المنزلية.",
+    hero: "editorial",
+    card: "bordered",
+    header: "centered",
+    radius: "soft",
+    layout: "grid",
+    font: "cairo",
+    colors: { primary: "#8A5A2B", secondary: "#3A2A1C", background: "#FCF8F2" },
+  },
+  {
+    value: "impact",
+    label: "Impact",
+    origin: "احترافي · بيع سريع",
+    description:
+      "نموذج وصل التسليم: شريط حبر علوي، أربع حقائق ثقة، وبطاقات بأختام للمسحوبات. مصمّم لتحويل عالٍ.",
+    hero: "waybill",
+    card: "stamp",
+    header: "parcel",
+    radius: "crisp",
+    layout: "grid",
+    font: "tajawal",
+    colors: { primary: "#0F7A4A", secondary: "#111318", background: "#F1F2F4" },
+  },
+  {
+    value: "runway",
+    label: "Runway",
+    origin: "احترافي · ستريت وير",
+    description:
+      "كتلة لونية جسورة، عرض كبير للمنتجات، وبطاقات بصور تمتلئ بالاسم. مناسب للأزياء الشبابية والسنيكرز.",
+    hero: "block",
+    card: "overlay",
+    header: "compact",
+    radius: "sharp",
+    layout: "showcase",
+    font: "readex",
+    colors: { primary: "#E11D48", secondary: "#0A0A0A", background: "#FFFFFF" },
+  },
+  {
+    value: "express",
+    label: "Express",
+    origin: "احترافي · الدفع عند الاستلام",
+    description:
+      "وصل تسليم كامل في الواجهة: بيانات المرسل، صورة المنتج بلا قص، وشريط الدفع عند الاستلام. للطلبات المباشرة.",
+    hero: "parcel",
+    card: "carton",
+    header: "parcel",
+    radius: "crisp",
+    layout: "grid",
+    font: "plex",
+    colors: { primary: "#111318", secondary: "#474D57", background: "#FFFFFF" },
+  },
+  {
+    value: "aura",
+    label: "Aura",
+    origin: "احترافي · عطور وفخامة",
+    description:
+      "إطار ذهبي شعري ولوحة داكنة بمنتصف الصفحة، حروف متباعدة وعنوان كبير. مصمّم للعطور والمجوهرات والمنتجات الفاخرة.",
+    hero: "aura",
+    card: "editorial",
+    header: "centered",
+    radius: "sharp",
+    layout: "grid",
+    font: "readex",
+    colors: { primary: "#B08A3E", secondary: "#141210", background: "#FBF9F5" },
+  },
+  {
+    value: "pulse",
+    label: "Pulse",
+    origin: "احترافي · رياضة ولياقة",
+    description:
+      "شريط داكن مائل مع أرقام إنجاز، عنوان عريض بحروف كبيرة، وبطاقات شبكية عالية التباين. للرياضة والمكمّلات.",
+    hero: "pulse",
+    card: "tile",
+    header: "compact",
+    radius: "crisp",
+    layout: "grid",
+    font: "tajawal",
+    colors: { primary: "#EA580C", secondary: "#0B0B0C", background: "#FFFFFF" },
+  },
+  {
+    value: "maison",
+    label: "Maison",
+    origin: "احترافي · أثاث وديكور",
+    description:
+      "بانر عريض يليه سطر تحريري هادئ بخطوط شعرية، وبطاقات مسطّحة بصور كبيرة. مناسب للأثاث والمفروشات.",
+    hero: "maison",
+    card: "plain",
+    header: "centered",
+    radius: "sharp",
+    layout: "grid",
+    font: "readex",
+    colors: { primary: "#6B5B4B", secondary: "#2A2420", background: "#F7F5F1" },
+  },
+  {
+    value: "fresh",
+    label: "Fresh",
+    origin: "احترافي · طبيعي وعضوي",
+    description:
+      "لوحة ناعمة بخلفية خضراء فاتحة، شارات ثقة صغيرة، وبطاقات بحدود رقيقة. للمنتجات الطبيعية والعضوية.",
+    hero: "fresh",
+    card: "bordered",
+    header: "classic",
+    radius: "round",
+    layout: "grid",
+    font: "cairo",
+    colors: { primary: "#3F8F5B", secondary: "#1F3D2B", background: "#F6FBF6" },
+  },
+  {
+    value: "techline",
+    label: "Techline",
+    origin: "احترافي · إكسسوارات تقنية",
+    description:
+      "شبكة تقنية داكنة، بيانات مواصفات بجانب العنوان، وبطاقات مواصفات صارمة. لإكسسوارات التقنية والشواحن.",
+    hero: "techline",
+    card: "bordered",
+    header: "classic",
+    radius: "soft",
+    layout: "grid",
+    font: "plex",
+    colors: { primary: "#0EA5E9", secondary: "#0B1220", background: "#F4F7FA" },
+  },
+  {
+    value: "horizon",
+    label: "Horizon",
+    origin: "احترافي · تجارة حديثة",
+    description:
+      "واجهة تحريرية واسعة: عنوان كبير بتباعد محكم، صورة طويلة بجانب النص مع بطاقة دفع عائمة، شارات ثقة أسفل الأزرار، وبطاقات تفصلها خطوط شعرية. الأنسب للمتاجر متعددة الأقسام.",
+    hero: "horizon",
+    card: "editorial",
+    header: "classic",
+    radius: "soft",
+    layout: "grid",
+    font: "plex",
+    colors: { primary: "#0F172A", secondary: "#64748B", background: "#FAFAFA" },
+  },
+  {
+    value: "meridian",
+    label: "Meridian",
+    origin: "احترافي · علامة راقية",
+    description:
+      "تكوين هادئ للماركات: نفس الواجهة التحريرية بإيقاع أبطأ، بطاقات مملوءة بالصور والاسم فوقها، ترويسة موسّطة، وزوايا دائرية ناعمة.",
+    hero: "horizon",
+    card: "overlay",
+    header: "centered",
+    radius: "round",
+    layout: "showcase",
+    font: "readex",
+    colors: { primary: "#1F2937", secondary: "#9A8467", background: "#FBF9F6" },
+  },
+];
+
+// Templates drawn in the printed-parcel / waybill language: media is shown
+// uncropped and surfaces use ruled borders instead of shadows.
+export const PRINT_TEMPLATES = ["impact", "express"];
+
+export const TEMPLATE_VALUES = STORE_TEMPLATES.map((template) => template.value);
+
+export const templateMeta = (key) =>
+  STORE_TEMPLATES.find((template) => template.value === key) || STORE_TEMPLATES[0];

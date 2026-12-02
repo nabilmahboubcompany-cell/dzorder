@@ -1,0 +1,137 @@
+{
+  "name": "PaymentRecord",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "store_name": {
+      "type": "string"
+    },
+    "subscription_id": {
+      "type": "string"
+    },
+    "plan_id": {
+      "type": "string"
+    },
+    "plan_name": {
+      "type": "string"
+    },
+    "amount": {
+      "type": "number"
+    },
+    "method": {
+      "type": "string",
+      "default": "manual",
+      "enum": [
+        "manual",
+        "cib",
+        "edahabia"
+      ],
+      "enumColors": [
+        "gray",
+        "blue",
+        "green"
+      ]
+    },
+    "reference": {
+      "type": "string"
+    },
+    "payer_name": {
+      "type": "string"
+    },
+    "proof_url": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "default": "pending",
+      "enum": [
+        "pending",
+        "approved",
+        "rejected"
+      ],
+      "enumColors": [
+        "yellow",
+        "green",
+        "red"
+      ]
+    },
+    "change_kind": {
+      "type": "string",
+      "default": "new",
+      "enum": [
+        "new",
+        "renewal",
+        "upgrade"
+      ],
+      "enumColors": [
+        "blue",
+        "purple",
+        "yellow"
+      ]
+    },
+    "proration_credit": {
+      "type": "number",
+      "default": 0
+    },
+    "invoice_number": {
+      "type": "string"
+    },
+    "paid_at": {
+      "type": "string"
+    },
+    "period_start": {
+      "type": "string"
+    },
+    "period_end": {
+      "type": "string"
+    },
+    "reviewed_at": {
+      "type": "string"
+    },
+    "review_note": {
+      "type": "string"
+    },
+    "billing_cycle": {
+      "type": "string",
+      "enum": [
+        "monthly",
+        "yearly"
+      ]
+    },
+    "period_months": {
+      "type": "number",
+      "default": 1
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "store_id",
+    "amount"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

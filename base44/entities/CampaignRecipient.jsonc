@@ -1,0 +1,132 @@
+{
+  "name": "CampaignRecipient",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "campaign_id": {
+      "type": "string"
+    },
+    "campaign_name": {
+      "type": "string"
+    },
+    "rule_id": {
+      "type": "string"
+    },
+    "rule_name": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "default": "campaign",
+      "enum": [
+        "campaign",
+        "automation"
+      ],
+      "enumColors": [
+        "blue",
+        "purple"
+      ]
+    },
+    "customer_name": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "channel": {
+      "type": "string",
+      "default": "whatsapp",
+      "enum": [
+        "whatsapp",
+        "sms"
+      ],
+      "enumColors": [
+        "green",
+        "blue"
+      ]
+    },
+    "body": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "default": "pending",
+      "enum": [
+        "pending",
+        "sent",
+        "skipped"
+      ],
+      "enumColors": [
+        "yellow",
+        "green",
+        "gray"
+      ]
+    },
+    "scheduled_at": {
+      "type": "string"
+    },
+    "sent_at": {
+      "type": "string"
+    },
+    "order_id": {
+      "type": "string"
+    },
+    "order_number": {
+      "type": "string"
+    },
+    "converted": {
+      "type": "boolean",
+      "default": false
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "store_id",
+    "phone"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "data.store_id": "{{user.data.store_id}}"
+    },
+    "update": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

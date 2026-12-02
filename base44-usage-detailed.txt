@@ -1,0 +1,532 @@
+﻿C:\Projects\DzOrder\src\components\auth\ConsentPage.jsx:13: // Do not change the `base44.mcp` calls or the `ctx` handling — styling and copy
+C:\Projects\DzOrder\src\components\auth\ConsentPage.jsx:115: const data = await base44.mcp.getConsentInfo(ctx);
+C:\Projects\DzOrder\src\components\auth\ConsentPage.jsx:137: const data = await base44.mcp.respondToConsent(ctx, action);
+C:\Projects\DzOrder\src\components\auth\ForgotPasswordPage.jsx:23: await base44.auth.resetPasswordRequest(email);
+C:\Projects\DzOrder\src\components\auth\LoginPage.jsx:49: const me = await base44.auth.me();
+C:\Projects\DzOrder\src\components\auth\RegisterPage.jsx:42: await base44.auth.register({ email, password });
+C:\Projects\DzOrder\src\components\auth\RegisterPage.jsx:43: base44.analytics.track({ eventName: "seller_registered" });
+C:\Projects\DzOrder\src\components\auth\RegisterPage.jsx:57: const result = await base44.auth.verifyOtp({ email, otpCode });
+C:\Projects\DzOrder\src\components\auth\RegisterPage.jsx:62: if (result?.access_token) base44.auth.setToken(result.access_token);
+C:\Projects\DzOrder\src\components\auth\RegisterPage.jsx:76: await base44.auth.resendOtp(email);
+C:\Projects\DzOrder\src\components\auth\ResetPasswordPage.jsx:28: await base44.auth.resetPassword({ resetToken: token, newPassword: password });
+C:\Projects\DzOrder\src\components\billing\ActivationDialog.jsx:87: const { file_uri } = await base44.integrations.Core.UploadPrivateFile({ file });
+C:\Projects\DzOrder\src\components\customers\NewCustomerDialog.jsx:42: queryFn: async () => (await base44.entities.Wilaya.list({ sort: "code", limit: 100 })).items ?? [],
+C:\Projects\DzOrder\src\components\dashboard\AppShell.jsx:192: base44.entities.Notification.count({
+C:\Projects\DzOrder\src\components\media\ImageUploader.jsx:44: const { file_url } = await base44.integrations.Core.UploadPublicFile({ file });
+C:\Projects\DzOrder\src\components\products\image-tools.js:39: const { file_url } = await base44.integrations.Core.UploadPublicFile({ file: prepared });
+C:\Projects\DzOrder\src\components\products\image-tools.js:70: const { file_url } = await base44.integrations.Core.UploadPublicFile({ file });
+C:\Projects\DzOrder\src\components\settings\ProjectProfileTab.jsx:36: const { file_url } = await base44.integrations.Core.UploadPublicFile({ file });
+C:\Projects\DzOrder\src\components\shop\CustomOrderFields.jsx:32: base44.entities.Wilaya
+C:\Projects\DzOrder\src\components\shop\CustomOrderFields.jsx:79: const { file_uri } = await base44.integrations.Core.UploadPrivateFile({ file });
+C:\Projects\DzOrder\src\components\shop\LandingOrderForm.jsx:91: queryFn: async () => (await base44.entities.Wilaya.list({ sort: "code", limit: 100 })).items ?? [],
+C:\Projects\DzOrder\src\components\shop\LandingOrderForm.jsx:99: (await base44.entities.Municipality.filter({ wilaya_code: values.wilaya_code }, { sort: "name_ar", limit: 200 })).items ?? [],
+C:\Projects\DzOrder\src\components\shop\ProductOrderForm.jsx:80: queryFn: async () => (await base44.entities.Wilaya.list({ sort: "code", limit: 100 })).items ?? [],
+C:\Projects\DzOrder\src\components\shop\ProductOrderForm.jsx:88: (await base44.entities.Municipality.filter({ wilaya_code: form.wilaya_code }, { sort: "name_ar", limit: 200 })).items ?? [],
+C:\Projects\DzOrder\src\components\shop\ProductReviews.jsx:76: const { file_url } = await base44.integrations.Core.UploadPublicFile({ file });
+C:\Projects\DzOrder\src\components\shop\ProductReviews.jsx:106: const { file_url } = await base44.integrations.Core.UploadPublicFile({ file });
+C:\Projects\DzOrder\src\components\support\Attachments.jsx:19: const { signed_url } = await base44.integrations.Core.CreateFileSignedUrl({ file_uri: uri });
+C:\Projects\DzOrder\src\lib\ad-account-fns.js:21: return { store: access.store, db: base44.asServiceRole.entities };
+C:\Projects\DzOrder\src\lib\ad-account-fns.js:41: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\ad-account-fns.js:79: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\ad-account-fns.js:128: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\ad-account-fns.js:140: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\ad-account-fns.js:169: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\admin-fns.js:17: await base44.asServiceRole.entities.PlatformAuditLog.create({
+C:\Projects\DzOrder\src\lib\admin-fns.js:32: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\admin-fns.js:90: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\admin-fns.js:103: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\admin-fns.js:118: context.getBase44(),
+C:\Projects\DzOrder\src\lib\admin-fns.js:141: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\admin-fns.js:150: base44: context.getBase44(),
+C:\Projects\DzOrder\src\lib\admin-fns.js:168: context.getBase44(),
+C:\Projects\DzOrder\src\lib\admin-fns.js:199: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\admin-fns.js:217: await audit(context.getBase44(), context.user, "settings.update", "PlatformSetting", setting.id, data.brand_name, "");
+C:\Projects\DzOrder\src\lib\admin-fns.js:241: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\admin-fns.js:242: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\admin-fns.js:307: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\admin-fns.js:308: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\admin-fns.js:341: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\admin-fns.js:345: await audit(context.getBase44(), context.user, data.is_active ? "plan.activate" : "plan.deactivate", "SubscriptionPlan", plan.id, plan.name, "");
+C:\Projects\DzOrder\src\lib\admin-fns.js:363: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\admin-fns.js:433: await audit(context.getBase44(), context.user, "subscription.activate", "Store", store.id, store.name, `${plan.name} — ${data.months} شهر`);
+C:\Projects\DzOrder\src\lib\ai.server.js:4: // key, billed to the app's AI credits. Pass `context.getBase44()`. The gateway is
+C:\Projects\DzOrder\src\lib\ai.server.js:9: const { baseURL, token, headers } = base44.asServiceRole.aiGateway.connection();
+C:\Projects\DzOrder\src\lib\api-keys-fns.js:12: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\api-keys-fns.js:16: return { base44, db: base44.asServiceRole.entities, store: access.store };
+C:\Projects\DzOrder\src\lib\apps-fns.js:19: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\apps-fns.js:23: return { base44, db: base44.asServiceRole.entities, store: access.store, access };
+C:\Projects\DzOrder\src\lib\assistant-fns.js:15: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\assistant-fns.js:16: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\assistant-fns.js:94: const answer = await base44.asServiceRole.integrations.Core.InvokeLLM({ prompt });
+C:\Projects\DzOrder\src\lib\auth-middleware.js:1: import { createClientFromRequest, getAccessToken } from "@base44/sdk";
+C:\Projects\DzOrder\src\lib\auth-middleware.js:5: // Both middlewares hand handlers the same lazy `context.getBase44()`: a
+C:\Projects\DzOrder\src\lib\auth-middleware.js:12: return next({ context: { getBase44: () => (client ??= createClientFromRequest(request)) } });
+C:\Projects\DzOrder\src\lib\auth-middleware.js:16: // access token with the call so `context.getBase44()` acts as the visitor (entity
+C:\Projects\DzOrder\src\lib\auth-middleware.js:26: // (`server.handlers`) receives the same `context.getBase44()` as a server function.
+C:\Projects\DzOrder\src\lib\AuthContext.jsx:18: if (!base44.auth.hasToken()) return { user: null, error: null };
+C:\Projects\DzOrder\src\lib\AuthContext.jsx:20: return { user: await base44.auth.me(), error: null };
+C:\Projects\DzOrder\src\lib\AuthContext.jsx:53: base44.auth.logout(window.location.origin);
+C:\Projects\DzOrder\src\lib\AuthContext.jsx:58: navigateToLogin: () => base44.auth.redirectToLogin(currentUrl()),
+C:\Projects\DzOrder\src\lib\authMfa.js:25: if (result.access_token) base44.auth.setToken(result.access_token);
+C:\Projects\DzOrder\src\lib\authMfa.js:45: if (info.auth_config?.mfa_policy !== "required") return base44.auth.loginWithProvider(provider, returnTo);
+C:\Projects\DzOrder\src\lib\authMfaFlow.js:52: if (result.access_token) base44.auth.setToken(result.access_token);
+C:\Projects\DzOrder\src\lib\authMfaFlow.js:92: if (result.access_token) base44.auth.setToken(result.access_token);
+C:\Projects\DzOrder\src\lib\authMfaFlow.js:113: return base44.auth.loginWithProvider(provider, returnTo);
+C:\Projects\DzOrder\src\lib\authReturnTo.js:47: const me = await base44.auth.me();
+C:\Projects\DzOrder\src\lib\automation-fns.js:10: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\automation-fns.js:14: return { base44, db: base44.asServiceRole.entities, store: access.store };
+C:\Projects\DzOrder\src\lib\automation.server.js:330: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\barcode-fns.js:30: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\barcode-fns.js:31: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\barcode-fns.js:82: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\barcode-fns.js:83: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\barcode-fns.js:127: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\barcode-fns.js:128: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\barcode-fns.js:175: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\barcode-fns.js:176: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\brand-fns.js:34: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\brand-fns.js:38: return { base44, db: base44.asServiceRole.entities, store: access.store };
+C:\Projects\DzOrder\src\lib\call-attempts-fns.js:14: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\call-attempts-fns.js:15: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\call-attempts-fns.js:64: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\call-attempts-fns.js:65: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\capi.server.js:37: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\capi.server.js:159: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\carrier-fns.js:44: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\carrier-fns.js:47: await base44.asServiceRole.entities.CarrierIntegration.filter({ store_id: store.id }, { limit: 30 }),
+C:\Projects\DzOrder\src\lib\carrier-fns.js:77: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\carrier-fns.js:78: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\carrier-fns.js:130: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\carrier-fns.js:131: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\carrier-fns.js:160: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\carrier-fns.js:161: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\carrier-fns.js:173: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\carrier-fns.js:174: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\connection-fns.js:12: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\connection-fns.js:16: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\contact-fns.js:19: const record = await context.getBase44().asServiceRole.entities.ContactMessage.create({
+C:\Projects\DzOrder\src\lib\cost-fns.js:19: return { store: access.store, db: base44.asServiceRole.entities };
+C:\Projects\DzOrder\src\lib\cost-fns.js:46: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\cost-fns.js:140: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\cost-fns.js:167: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\cost-fns.js:189: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\cost-fns.js:214: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\cost-fns.js:234: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\cost-fns.js:257: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\coupons-fns.js:12: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\coupons-fns.js:16: return { db: base44.asServiceRole.entities, store: access.store };
+C:\Projects\DzOrder\src\lib\coupons-fns.js:50: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\customers-fns.js:119: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\customers-fns.js:120: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\customers-fns.js:207: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\customers-fns.js:208: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\customers-fns.js:323: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\customers-fns.js:328: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\customers-fns.js:367: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\customers-fns.js:368: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\dashboard-fns.js:74: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\dashboard-fns.js:75: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\delivery-fns.js:66: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\delivery-fns.js:67: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\delivery-fns.js:163: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\delivery-fns.js:164: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\delivery-fns.js:264: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\delivery-fns.js:265: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\delivery-fns.js:346: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\delivery-fns.js:351: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\delivery-fns.js:388: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\delivery-fns.js:389: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\delivery-fns.js:441: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\delivery-fns.js:442: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\delivery-fns.js:461: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\delivery-fns.js:462: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\demo-fns.js:10: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\demo-fns.js:14: return { db: base44.asServiceRole.entities, store: access.store };
+C:\Projects\DzOrder\src\lib\drivers-fns.js:13: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\drivers-fns.js:17: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\drivers-fns.js:233: base44: context.getBase44(),
+C:\Projects\DzOrder\src\lib\feed-fns.js:11: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\feed-fns.js:14: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\finance-fns.js:53: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\finance-fns.js:54: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\finance-fns.js:218: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\finance-fns.js:219: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\forms-fns.js:56: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\forms-fns.js:57: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\forms-fns.js:84: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\forms-fns.js:85: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\forms-fns.js:126: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\forms-fns.js:127: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\forms-fns.js:162: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\forms-fns.js:163: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\forms-fns.js:188: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\forms-fns.js:189: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\forms-fns.js:206: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\forms-fns.js:207: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\forms-fns.js:259: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\forms-fns.js:300: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\forms-fns.js:301: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\forms-fns.js:345: base44.analytics.track({ eventName: "form_submitted" });
+C:\Projects\DzOrder\src\lib\funnel-fns.js:47: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\funnel-fns.js:141: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\funnel-fns.js:173: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\funnel-fns.js:200: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\funnel-fns.js:268: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\funnel-fns.js:272: return { db: base44.asServiceRole.entities, store: access.store };
+C:\Projects\DzOrder\src\lib\growth-fns.js:15: return { access, store: access.store, db: base44.asServiceRole.entities };
+C:\Projects\DzOrder\src\lib\growth-fns.js:26: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\growth-fns.js:112: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\growth-fns.js:130: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\growth-fns.js:158: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\growth-fns.js:216: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\growth-fns.js:231: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\growth-fns.js:297: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\growth-fns.js:319: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\growth-fns.js:340: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\growth-fns.js:370: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\growth-fns.js:391: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\growth-fns.js:405: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\growth-fns.js:420: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\growth-fns.js:434: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\growth-fns.js:450: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\growth-fns.js:506: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\growth-fns.js:543: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\growth-fns.js:560: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\growth-fns.js:574: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\growth-fns.js:595: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\import-fns.js:24: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\import-fns.js:28: return { base44, db: base44.asServiceRole.entities, store: access.store };
+C:\Projects\DzOrder\src\lib\import-fns.js:414: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\import-fns.js:418: await base44.asServiceRole.entities.ImportJob.filter(
+C:\Projects\DzOrder\src\lib\import-fns.js:449: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\integration-log-fns.js:15: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\integration-log-fns.js:19: return { base44, db: base44.asServiceRole.entities, store: access.store };
+C:\Projects\DzOrder\src\lib\inventory-fns.js:54: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\inventory-fns.js:55: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\inventory-fns.js:257: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\inventory-fns.js:262: await base44.asServiceRole.entities.Store.update(store.id, {
+C:\Projects\DzOrder\src\lib\inventory-fns.js:284: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\inventory-fns.js:285: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\inventory-fns.js:401: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\inventory-fns.js:402: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\inventory-fns.js:501: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\inventory-fns.js:502: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\landing-fns.js:15: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\landing-fns.js:19: return { base44, db: base44.asServiceRole.entities, store: access.store };
+C:\Projects\DzOrder\src\lib\ledger.server.js:19: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\ledger.server.js:65: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\ledger.server.js:89: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\lifetime-fns.js:8: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\marketing-fns.js:16: return { store: access.store, db: base44.asServiceRole.entities, access };
+C:\Projects\DzOrder\src\lib\marketing-fns.js:38: const { store, db } = await marketingContext(context.getBase44(), context.user);
+C:\Projects\DzOrder\src\lib\marketing-fns.js:99: const { store, db } = await marketingContext(context.getBase44(), context.user);
+C:\Projects\DzOrder\src\lib\marketing-fns.js:120: const { store, db, access } = await marketingContext(context.getBase44(), context.user);
+C:\Projects\DzOrder\src\lib\marketing-fns.js:167: const { store, db } = await marketingContext(context.getBase44(), context.user);
+C:\Projects\DzOrder\src\lib\marketing-fns.js:181: const { store, db } = await marketingContext(context.getBase44(), context.user);
+C:\Projects\DzOrder\src\lib\marketing-fns.js:215: const { store, db } = await marketingContext(context.getBase44(), context.user);
+C:\Projects\DzOrder\src\lib\marketing-fns.js:245: const { store, db } = await marketingContext(context.getBase44(), context.user);
+C:\Projects\DzOrder\src\lib\marketing-fns.js:272: const { store, db } = await marketingContext(context.getBase44(), context.user);
+C:\Projects\DzOrder\src\lib\marketing-fns.js:289: const { store, db } = await marketingContext(context.getBase44(), context.user);
+C:\Projects\DzOrder\src\lib\notification-fns.js:19: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\notification-fns.js:22: return { base44, db: base44.asServiceRole.entities, access, store: access.store };
+C:\Projects\DzOrder\src\lib\notification-fns.js:254: await base44.asServiceRole.integrations.Core.SendEmail({
+C:\Projects\DzOrder\src\lib\order-edit-fns.js:52: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\order-edit-fns.js:53: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\order-edit-fns.js:139: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\order-edit-fns.js:140: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\order-edit-fns.js:189: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\order-edit-fns.js:190: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\order-edit-fns.js:230: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\order-edit-fns.js:231: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\order-edit-fns.js:274: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\order-edit-fns.js:275: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\order-email.server.js:15: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\order-email.server.js:83: await base44.asServiceRole.integrations.Core.SendEmail({
+C:\Projects\DzOrder\src\lib\order-ops-fns.js:44: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\order-ops-fns.js:45: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\order-ops-fns.js:234: base44: context.getBase44(),
+C:\Projects\DzOrder\src\lib\order-status.server.js:27: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\orders-fns.js:84: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\orders-fns.js:85: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\orders-fns.js:171: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\orders-fns.js:172: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\orders-fns.js:384: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\orders-fns.js:409: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\orders-fns.js:410: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\orders-fns.js:559: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\orders-fns.js:560: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\orders-fns.js:603: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\orders-fns.js:604: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\payments-fns.js:70: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\payments-fns.js:84: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\payments-fns.js:126: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\payments-fns.js:143: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\payments-fns.js:147: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\payments-fns.js:168: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\payments-fns.js:207: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\payments-fns.js:212: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\payments-fns.js:272: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\payments-fns.js:297: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\payments-fns.js:387: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\payments-fns.js:406: base44: context.getBase44(),
+C:\Projects\DzOrder\src\lib\payments-fns.js:422: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\payments-fns.js:450: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\payments-fns.js:451: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\payments-fns.js:476: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\payments-fns.js:477: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\payments-fns.js:506: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\payments-fns.js:507: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\payments-fns.js:526: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\pixel-fns.js:10: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\plan-change.server.js:91: const service = base44?.asServiceRole;
+C:\Projects\DzOrder\src\lib\plan-requests-fns.js:22: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\plan-requests-fns.js:55: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\plan-requests-fns.js:85: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\pos-fns.js:141: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\pos-fns.js:142: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\pos-fns.js:215: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\pos-fns.js:216: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\pos-fns.js:253: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\pos-fns.js:254: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\pos-fns.js:304: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\pos-fns.js:305: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\pos-fns.js:473: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\pos-fns.js:474: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\pos-fns.js:551: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\pos-fns.js:552: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\pos-fns.js:594: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\pos-fns.js:595: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\product-fns.js:15: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\product-fns.js:19: return { base44, db: base44.asServiceRole.entities, access, store: access.store };
+C:\Projects\DzOrder\src\lib\profit-fns.js:17: return { store: access.store, db: base44.asServiceRole.entities };
+C:\Projects\DzOrder\src\lib\profit-fns.js:170: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\public-fns.js:223: const stores = asArray(await base44.asServiceRole.entities.Store.filter({ slug }));
+C:\Projects\DzOrder\src\lib\public-fns.js:231: const rows = asArray(await base44.asServiceRole.entities.PlatformSetting.list({ limit: 1 }));
+C:\Projects\DzOrder\src\lib\public-fns.js:245: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\public-fns.js:251: await base44.asServiceRole.entities.Product.filter(
+C:\Projects\DzOrder\src\lib\public-fns.js:257: await base44.asServiceRole.entities.ProductCategory.filter(
+C:\Projects\DzOrder\src\lib\public-fns.js:263: await base44.asServiceRole.entities.ThemePage.filter({ store_id: store.id, surface: "home" }, { limit: 1 }),
+C:\Projects\DzOrder\src\lib\public-fns.js:267: const reviewRows = await base44.asServiceRole.entities.ProductReview.filter(
+C:\Projects\DzOrder\src\lib\public-fns.js:272: const listRatings = await ratingsMap(base44.asServiceRole.entities, store.id, products.map((row) => row.id));
+C:\Projects\DzOrder\src\lib\public-fns.js:275: store: publicStore(store, onlineEnabled, await pixelsFor(base44.asServiceRole.entities, store)),
+C:\Projects\DzOrder\src\lib\public-fns.js:318: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\public-fns.js:321: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\public-fns.js:329: store: publicStore(store, false, await pixelsFor(base44.asServiceRole.entities, store)),
+C:\Projects\DzOrder\src\lib\public-fns.js:376: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\public-fns.js:381: await base44.asServiceRole.entities.Product.filter({
+C:\Projects\DzOrder\src\lib\public-fns.js:392: await base44.asServiceRole.entities.ProductVariant.filter({ product_id: product.id }),
+C:\Projects\DzOrder\src\lib\public-fns.js:397: await base44.asServiceRole.entities.ProductReview.filter(
+C:\Projects\DzOrder\src\lib\public-fns.js:407: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\public-fns.js:463: store: publicStore(store, onlineEnabled, await pixelsFor(base44.asServiceRole.entities, store)),
+C:\Projects\DzOrder\src\lib\public-fns.js:506: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\public-fns.js:507: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\public-fns.js:614: store: publicStore(store, onlineEnabled, await pixelsFor(base44.asServiceRole.entities, store)),
+C:\Projects\DzOrder\src\lib\public-fns.js:710: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\public-fns.js:711: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\public-fns.js:1176: await sendOrderWebhook({ base44: context.getBase44(), store, order, items: lineItems });
+C:\Projects\DzOrder\src\lib\public-fns.js:1235: base44.analytics.track({ eventName: "order_created" });
+C:\Projects\DzOrder\src\lib\public-fns.js:1252: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\public-fns.js:1266: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\public-fns.js:1267: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\public-fns.js:1320: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\public-fns.js:1371: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\public-fns.js:1372: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\public-fns.js:1422: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\public-fns.js:1494: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\questions-fns.js:11: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\questions-fns.js:15: return { db: base44.asServiceRole.entities, store: access.store, user: context.user };
+C:\Projects\DzOrder\src\lib\questions-fns.js:39: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\questions-fns.js:78: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\recovery-fns.js:13: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\recovery-fns.js:17: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\recovery-fns.js:62: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\reviews-fns.js:35: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\reviews-fns.js:39: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\reviews-fns.js:58: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\reviews-fns.js:213: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\reviews-fns.js:260: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\seller-fns.js:38: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\seller-fns.js:86: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\seller-fns.js:87: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\seller-fns.js:103: const store = await base44.entities.Store.create({
+C:\Projects\DzOrder\src\lib\seller-fns.js:202: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\seller-fns.js:207: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\seller-fns.js:244: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\seller-fns.js:250: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\seller-fns.js:283: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\seller-fns.js:287: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\seller-fns.js:324: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\seller-fns.js:328: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\seller-fns.js:402: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\seller-fns.js:407: const order = await base44.asServiceRole.entities.Order.get(data.order_id).catch(() => null);
+C:\Projects\DzOrder\src\lib\seller-fns.js:447: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\seller-fns.js:448: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\seller-fns.js:613: base44.analytics.track({ eventName: "order_created" });
+C:\Projects\DzOrder\src\lib\seller-fns.js:658: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\seller-fns.js:662: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\seller-fns.js:768: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\seller-fns.js:772: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\seller-fns.js:814: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\seller-fns.js:818: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\seller-fns.js:875: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\seller-fns.js:879: const db = base44.entities;
+C:\Projects\DzOrder\src\lib\seller-fns.js:914: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\seller-fns.js:915: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\seller-fns.js:1008: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\seller-fns.js:1009: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\seo-fns.js:15: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\seo-fns.js:20: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\sheets-fns.js:12: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\sheets-fns.js:16: return { base44, db: base44.asServiceRole.entities, store: access.store };
+C:\Projects\DzOrder\src\lib\shipment-fns.js:88: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\shipment-fns.js:89: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\shipment-fns.js:133: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\shipment-fns.js:134: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\shipment-fns.js:219: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\shipment-fns.js:244: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\shipment-fns.js:245: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\shipment-fns.js:301: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\shipment-fns.js:302: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\shipment-fns.js:370: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\shipment-fns.js:398: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\shipment-fns.js:399: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\shipment-fns.js:437: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\shipment-fns.js:438: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\shipment-fns.js:484: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\shipment-fns.js:485: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\stats-fns.js:17: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\stats-fns.js:23: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\stock-alerts-fns.js:19: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\stock-count-fns.js:44: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\stock-count-fns.js:45: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\stock-count-fns.js:58: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\stock-count-fns.js:59: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\stock-count-fns.js:127: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\stock-count-fns.js:128: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\stock-count-fns.js:154: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\stock-count-fns.js:155: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\stock-count-fns.js:192: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\stock-count-fns.js:193: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-design-fns.js:25: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\store-design-fns.js:29: return { base44, db: base44.asServiceRole.entities, store: access.store };
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:76: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:77: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:223: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:233: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:252: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:276: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:288: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:303: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:322: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:333: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:362: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:385: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:407: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:428: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:518: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:549: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:579: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:620: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:639: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:661: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:685: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:745: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\store-settings-fns.js:805: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\suppliers-fns.js:12: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\suppliers-fns.js:16: return { db: base44.asServiceRole.entities, store: access.store, access };
+C:\Projects\DzOrder\src\lib\support-fns.js:57: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\support-fns.js:60: return { base44, db: base44.asServiceRole.entities, access, store: access.store };
+C:\Projects\DzOrder\src\lib\support-fns.js:84: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\support-fns.js:146: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\support-fns.js:147: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\support-fns.js:178: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\support-fns.js:179: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\support-fns.js:222: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\support-fns.js:241: return context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\support-fns.js:309: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\support-fns.js:354: await base44.asServiceRole.integrations.Core.SendEmail({
+C:\Projects\DzOrder\src\lib\support-fns.js:422: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\task-fns.js:13: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\task-fns.js:16: return { base44, db: base44.asServiceRole.entities, access, store: access.store };
+C:\Projects\DzOrder\src\lib\team-access.js:156: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\team-access.js:198: const subs = asArray(await base44.asServiceRole.entities.SellerSubscription.filter({ store_id: store.id }, { limit: 1 }));
+C:\Projects\DzOrder\src\lib\team-access.js:202: plan = await base44.asServiceRole.entities.SubscriptionPlan.get(subscription.plan_id).catch(() => null);
+C:\Projects\DzOrder\src\lib\team-fns.js:38: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\team-fns.js:41: return { base44, db: base44.asServiceRole.entities, access, store: access.store };
+C:\Projects\DzOrder\src\lib\team-invite-fns.js:11: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\team-invite-fns.js:15: return { base44, db: base44.asServiceRole.entities, store: access.store, access };
+C:\Projects\DzOrder\src\lib\team-invite-fns.js:72: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\team-invite-fns.js:94: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\team-invite-fns.js:95: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\team-invite-fns.js:141: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\team-invite-fns.js:145: return { rows: await listAudit(base44.asServiceRole.entities, access.store.id, { limit: data?.limit || 100 }) };
+C:\Projects\DzOrder\src\lib\templates-fns.js:23: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\templates-fns.js:27: return { db: base44.asServiceRole.entities, access, store: access.store };
+C:\Projects\DzOrder\src\lib\thankyou-fns.js:26: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\thankyou-fns.js:30: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\thankyou-fns.js:63: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\thankyou-fns.js:67: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\theme-fns.js:31: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\theme-fns.js:35: return { base44, db: base44.asServiceRole.entities, store: access.store };
+C:\Projects\DzOrder\src\lib\theme-market-fns.js:28: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\theme-market-fns.js:32: return { base44, db: base44.asServiceRole.entities, store: access.store };
+C:\Projects\DzOrder\src\lib\theme-page-fns.js:17: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\theme-page-fns.js:21: return { base44, db: base44.asServiceRole.entities, store: access.store };
+C:\Projects\DzOrder\src\lib\today-fns.js:20: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\today-fns.js:21: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\views-fns.js:10: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\views-fns.js:13: return { db: base44.asServiceRole.entities, store: access.store };
+C:\Projects\DzOrder\src\lib\wallet-fns.js:14: return { store: access.store, db: base44.asServiceRole.entities };
+C:\Projects\DzOrder\src\lib\wallet-fns.js:46: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\wallet-fns.js:154: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\wallet-fns.js:206: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\wallet-fns.js:247: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\wallet-fns.js:286: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\webhook-fns.js:45: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\webhook-fns.js:46: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\webhook-fns.js:71: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\webhook-fns.js:72: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\webhook-fns.js:100: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\webhook-fns.js:101: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\webhook-fns.js:140: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\webhook-fns.js:144: await assertPlanFeature(base44.asServiceRole.entities, access.store.id, "webhooks");
+C:\Projects\DzOrder\src\lib\webhook-fns.js:145: const rows = asArray(await base44.asServiceRole.entities.WebhookDelivery.filter(
+C:\Projects\DzOrder\src\lib\webhook-fns.js:156: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\webhook-fns.js:160: await assertPlanFeature(base44.asServiceRole.entities, access.store.id, "webhooks");
+C:\Projects\DzOrder\src\lib\webhook-fns.js:173: const base44 = context.getBase44();
+C:\Projects\DzOrder\src\lib\webhook-fns.js:177: await assertPlanFeature(base44.asServiceRole.entities, access.store.id, "webhooks");
+C:\Projects\DzOrder\src\lib\webhook.server.js:112: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\webhook.server.js:241: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\lib\webhook.server.js:253: const db = base44.asServiceRole.entities;
+C:\Projects\DzOrder\src\routes\api\v1\orders.js:29: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\routes\api\v1\products.js:35: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\routes\api\v1\products.js:57: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\routes\api\automation-run.js:31: base44: context.getBase44(),
+C:\Projects\DzOrder\src\routes\api\channel-ingest.js:46: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\routes\api\feed.$slug.js:31: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\routes\api\sitemap.js:12: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\routes\api\slickpay-webhook.js:58: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\routes\api\slickpay-webhook.js:69: base44: context.getBase44(),
+C:\Projects\DzOrder\src\routes\api\t7check.js:11: const db = context.getBase44().asServiceRole.entities;
+C:\Projects\DzOrder\src\routes\_authed\admin\content.jsx:42: const testimonials = await base44.entities.Testimonial.list({ sort: "sort_order", limit: 50 });
+C:\Projects\DzOrder\src\routes\_authed\admin\content.jsx:43: const faqs = await base44.entities.Faq.list({ sort: "sort_order", limit: 50 });
+C:\Projects\DzOrder\src\routes\_authed\admin\logs.jsx:40: queryFn: async () => (await base44.entities.PlatformAuditLog.list({ sort: "-created_date", limit: 200 })).items ?? [],
+C:\Projects\DzOrder\src\routes\_authed\admin\payments.jsx:61: queryFn: async () => (await base44.entities.PaymentRecord.list({ sort: "-created_date", limit: 200 })).items ?? [],
+C:\Projects\DzOrder\src\routes\_authed\admin\payments.jsx:97: base44.integrations.Core.CreateFileSignedUrl({ file_uri: selected.proof_url })
+C:\Projects\DzOrder\src\routes\_authed\admin\plans.jsx:28: queryFn: async () => (await base44.entities.SubscriptionPlan.list({ sort: "sort_order", limit: 50 })).items ?? [],
+C:\Projects\DzOrder\src\routes\_authed\admin\sellers.jsx:51: queryFn: async () => (await base44.entities.Store.list({ sort: "-created_date", limit: 200 })).items ?? [],
+C:\Projects\DzOrder\src\routes\_authed\admin\sellers.jsx:57: (await base44.entities.SubscriptionPlan.filter({ is_active: true }, { sort: "sort_order", limit: 20 })).items ?? [],
+C:\Projects\DzOrder\src\routes\_authed\admin\settings.jsx:46: const list = await base44.entities.PlatformSetting.list({ limit: 1 });
+C:\Projects\DzOrder\src\routes\_authed\_app\customers.index.jsx:42: queryFn: async () => (await base44.entities.Wilaya.list({ sort: "code", limit: 100 })).items ?? [],
+C:\Projects\DzOrder\src\routes\_authed\_app\orders.index.jsx:60: queryFn: async () => (await base44.entities.Wilaya.list({ sort: "code", limit: 100 })).items ?? [],
+C:\Projects\DzOrder\src\routes\_authed\_app\orders.index.jsx:68: const page = await base44.entities.Product.filter({ store_id: store.id }, { sort: "name", limit: 200 });
+C:\Projects\DzOrder\src\routes\_authed\_app\products.categories.jsx:44: (await base44.entities.ProductCategory.filter({ store_id: store.id }, { sort: "sort_order", limit: 100 }))
+C:\Projects\DzOrder\src\routes\_authed\_app\products.categories.jsx:52: const result = await base44.entities.Product.aggregate({
+C:\Projects\DzOrder\src\routes\_authed\_app\settings.jsx:57: await base44.auth.updateMe({ full_name: account.full_name, phone: account.phone });
+C:\Projects\DzOrder\src\routes\_authed\_app\store.jsx:36: queryFn: async () => (await base44.entities.Wilaya.list({ sort: "code", limit: 100 })).items ?? [],
+C:\Projects\DzOrder\src\routes\_authed\_app\store.jsx:99: const { file_url } = await base44.integrations.Core.UploadPublicFile({ file });
+C:\Projects\DzOrder\src\routes\_authed\_app\support.$ticketId.jsx:64: const { file_uri } = await base44.integrations.Core.UploadPrivateFile({ file });
+C:\Projects\DzOrder\src\routes\_authed\_app\support.index.jsx:56: const { file_uri } = await base44.integrations.Core.UploadPrivateFile({ file });
+C:\Projects\DzOrder\src\routes\_authed\onboarding.jsx:50: queryFn: async () => (await base44.entities.Wilaya.list({ sort: "code", limit: 100 })).items ?? [],
+C:\Projects\DzOrder\src\routes\_site\shop.$slug.cart.jsx:66: queryFn: async () => (await base44.entities.Wilaya.list({ sort: "code", limit: 100 })).items ?? [],
+C:\Projects\DzOrder\src\start.js:5: // Every server function and server route gets `context.getBase44()`, acting as the visitor.

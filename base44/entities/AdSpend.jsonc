@@ -1,0 +1,136 @@
+{
+  "name": "AdSpend",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "platform": {
+      "type": "string",
+      "default": "meta",
+      "enum": [
+        "meta",
+        "tiktok",
+        "snapchat",
+        "google",
+        "other"
+      ],
+      "enumColors": [
+        "blue",
+        "gray",
+        "yellow",
+        "green",
+        "purple"
+      ]
+    },
+    "campaign": {
+      "type": "string"
+    },
+    "adset": {
+      "type": "string"
+    },
+    "amount": {
+      "type": "number",
+      "default": 0
+    },
+    "currency": {
+      "type": "string",
+      "default": "DZD",
+      "enum": [
+        "DZD",
+        "USD",
+        "EUR",
+        "GBP"
+      ],
+      "enumColors": [
+        "gray",
+        "green",
+        "blue",
+        "purple"
+      ]
+    },
+    "amount_dzd": {
+      "type": "number",
+      "default": 0
+    },
+    "fx_rate": {
+      "type": "number",
+      "default": 0
+    },
+    "spend_date": {
+      "type": "string"
+    },
+    "landing_slug": {
+      "type": "string"
+    },
+    "ad_account_id": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "default": "manual",
+      "enum": [
+        "manual",
+        "import",
+        "sync"
+      ],
+      "enumColors": [
+        "gray",
+        "blue",
+        "green"
+      ]
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "store_id",
+    "campaign",
+    "amount"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "data.store_id": "{{user.data.store_id}}"
+    },
+    "update": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

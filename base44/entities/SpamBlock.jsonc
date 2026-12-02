@@ -1,0 +1,88 @@
+{
+  "name": "SpamBlock",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "kind": {
+      "type": "string",
+      "default": "block",
+      "enum": [
+        "block",
+        "trusted"
+      ],
+      "enumColors": [
+        "red",
+        "green"
+      ]
+    },
+    "type": {
+      "type": "string",
+      "default": "phone",
+      "enum": [
+        "phone",
+        "ip",
+        "device"
+      ],
+      "enumColors": [
+        "blue",
+        "purple",
+        "gray"
+      ]
+    },
+    "value": {
+      "type": "string"
+    },
+    "note": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "store_id",
+    "kind",
+    "type",
+    "value"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "data.store_id": "{{user.data.store_id}}"
+    },
+    "update": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

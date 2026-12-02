@@ -1,0 +1,99 @@
+{
+  "name": "PosSession",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "terminal": {
+      "type": "string"
+    },
+    "stock_location_id": {
+      "type": "string"
+    },
+    "wallet_id": {
+      "type": "string"
+    },
+    "opened_by": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "default": "open",
+      "enum": [
+        "open",
+        "closed"
+      ],
+      "enumColors": [
+        "green",
+        "gray"
+      ]
+    },
+    "opened_at": {
+      "type": "string"
+    },
+    "closed_at": {
+      "type": "string"
+    },
+    "cash_expected": {
+      "type": "number",
+      "default": 0
+    },
+    "cash_counted": {
+      "type": "number",
+      "default": 0
+    },
+    "difference": {
+      "type": "number",
+      "default": 0
+    },
+    "note": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "store_id",
+    "status"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "data.store_id": "{{user.data.store_id}}"
+    },
+    "update": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

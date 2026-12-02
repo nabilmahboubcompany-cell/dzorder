@@ -1,0 +1,408 @@
+{
+  "name": "Order",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "order_number": {
+      "type": "string"
+    },
+    "tracking_token": {
+      "type": "string"
+    },
+    "cost_total": {
+      "type": "number",
+      "default": 0,
+      "rls": {
+        "read": {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        "write": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "customer_id": {
+      "type": "string"
+    },
+    "customer_name": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "secondary_phone": {
+      "type": "string"
+    },
+    "wilaya_code": {
+      "type": "string"
+    },
+    "wilaya_name": {
+      "type": "string"
+    },
+    "municipality": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "delivery_type": {
+      "type": "string",
+      "default": "home",
+      "enum": [
+        "home",
+        "office"
+      ],
+      "enumColors": [
+        "blue",
+        "purple"
+      ]
+    },
+    "office_name": {
+      "type": "string"
+    },
+    "utm_source": {
+      "type": "string"
+    },
+    "utm_medium": {
+      "type": "string"
+    },
+    "utm_campaign": {
+      "type": "string"
+    },
+    "utm_content": {
+      "type": "string"
+    },
+    "utm_term": {
+      "type": "string"
+    },
+    "items_count": {
+      "type": "number",
+      "default": 1
+    },
+    "subtotal": {
+      "type": "number",
+      "default": 0
+    },
+    "coupon_code": {
+      "type": "string"
+    },
+    "discount_total": {
+      "type": "number",
+      "default": 0
+    },
+    "delivery_fee": {
+      "type": "number",
+      "default": 0
+    },
+    "total": {
+      "type": "number",
+      "default": 0
+    },
+    "bump_total": {
+      "type": "number",
+      "default": 0
+    },
+    "funnel_id": {
+      "type": "string"
+    },
+    "funnel_step_id": {
+      "type": "string"
+    },
+    "funnel_session_token": {
+      "type": "string"
+    },
+    "payment_method": {
+      "type": "string",
+      "default": "cod"
+    },
+    "payment_status": {
+      "type": "string",
+      "default": "unpaid",
+      "enum": [
+        "unpaid",
+        "paid",
+        "refunded",
+        "failed"
+      ],
+      "enumColors": [
+        "yellow",
+        "green",
+        "purple",
+        "red"
+      ]
+    },
+    "payment_provider": {
+      "type": "string"
+    },
+    "payment_reference": {
+      "type": "string"
+    },
+    "payment_url": {
+      "type": "string"
+    },
+    "paid_at": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "default": "new",
+      "enum": [
+        "held",
+        "new",
+        "pending",
+        "confirmed",
+        "preparing",
+        "shipped",
+        "in_transit",
+        "delivered",
+        "cancelled",
+        "refused",
+        "returned"
+      ],
+      "enumColors": [
+        "red",
+        "blue",
+        "yellow",
+        "green",
+        "purple",
+        "blue",
+        "blue",
+        "green",
+        "red",
+        "red",
+        "yellow"
+      ]
+    },
+    "confirmation_status": {
+      "type": "string",
+      "default": "pending_confirmation",
+      "enum": [
+        "pending_confirmation",
+        "confirmed",
+        "rejected",
+        "no_answer"
+      ],
+      "enumColors": [
+        "yellow",
+        "green",
+        "red",
+        "gray"
+      ]
+    },
+    "delivery_status": {
+      "type": "string",
+      "default": "not_shipped",
+      "enum": [
+        "not_shipped",
+        "shipped",
+        "in_transit",
+        "delivered",
+        "returned",
+        "cancelled"
+      ],
+      "enumColors": [
+        "gray",
+        "blue",
+        "blue",
+        "green",
+        "yellow",
+        "red"
+      ]
+    },
+    "last_status_change_at": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "merged_into_id": {
+      "type": "string"
+    },
+    "merged_at": {
+      "type": "string"
+    },
+    "assigned_to_id": {
+      "type": "string"
+    },
+    "assigned_to_name": {
+      "type": "string"
+    },
+    "assigned_at": {
+      "type": "string"
+    },
+    "delivery_company_id": {
+      "type": "string"
+    },
+    "delivery_company_name": {
+      "type": "string"
+    },
+    "tracking_number": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "default": "manual",
+      "enum": [
+        "manual",
+        "store"
+      ],
+      "enumColors": [
+        "gray",
+        "green"
+      ]
+    },
+    "source_page": {
+      "type": "string"
+    },
+    "custom_answers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "quota_over": {
+      "type": "boolean",
+      "default": false
+    },
+    "stock_deducted": {
+      "type": "boolean",
+      "default": false
+    },
+    "sold_count_counted": {
+      "type": "boolean",
+      "default": false
+    },
+    "sold_count_released": {
+      "type": "boolean",
+      "default": false
+    },
+    "upsell_applied": {
+      "type": "boolean",
+      "default": false
+    },
+    "upsell_total": {
+      "type": "number",
+      "default": 0
+    },
+    "confirmed_at": {
+      "type": "string"
+    },
+    "shipped_at": {
+      "type": "string"
+    },
+    "delivered_at": {
+      "type": "string"
+    },
+    "cancelled_reason": {
+      "type": "string"
+    },
+    "form_id": {
+      "type": "string"
+    },
+    "form_type": {
+      "type": "string"
+    },
+    "is_test": {
+      "type": "boolean",
+      "default": false
+    },
+    "session_token": {
+      "type": "string"
+    },
+    "fill_ms": {
+      "type": "number",
+      "default": 0
+    },
+    "ip_address": {
+      "type": "string"
+    },
+    "user_agent": {
+      "type": "string"
+    },
+    "referrer": {
+      "type": "string"
+    },
+    "spam_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "duplicate_of_id": {
+      "type": "string"
+    },
+    "duplicate_of_number": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "store_id",
+    "order_number",
+    "customer_name",
+    "phone"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "data.store_id": "{{user.data.store_id}}"
+    },
+    "update": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

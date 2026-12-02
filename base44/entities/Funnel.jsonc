@@ -1,0 +1,159 @@
+{
+  "name": "Funnel",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "default": "draft",
+      "enum": [
+        "draft",
+        "published"
+      ],
+      "enumColors": [
+        "gray",
+        "green"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "default": "landing",
+            "enum": [
+              "landing",
+              "product",
+              "checkout",
+              "upsell",
+              "thankyou"
+            ],
+            "enumColors": [
+              "blue",
+              "purple",
+              "green",
+              "yellow",
+              "gray"
+            ]
+          },
+          "label": {
+            "type": "string"
+          },
+          "product_id": {
+            "type": "string"
+          },
+          "product_name": {
+            "type": "string"
+          },
+          "landing_id": {
+            "type": "string"
+          },
+          "theme_page_id": {
+            "type": "string"
+          },
+          "blocks": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "headline": {
+            "type": "string"
+          },
+          "subtitle": {
+            "type": "string"
+          },
+          "cta_text": {
+            "type": "string"
+          },
+          "next": {
+            "type": "string"
+          },
+          "on_accept": {
+            "type": "string"
+          },
+          "on_reject": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "views": {
+      "type": "number",
+      "default": 0
+    },
+    "orders": {
+      "type": "number",
+      "default": 0
+    },
+    "revenue": {
+      "type": "number",
+      "default": 0
+    },
+    "published_at": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "store_id",
+    "name",
+    "slug"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "data.store_id": "{{user.data.store_id}}"
+    },
+    "update": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

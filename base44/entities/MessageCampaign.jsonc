@@ -1,0 +1,124 @@
+{
+  "name": "MessageCampaign",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "channel": {
+      "type": "string",
+      "default": "whatsapp",
+      "enum": [
+        "whatsapp",
+        "sms"
+      ],
+      "enumColors": [
+        "green",
+        "blue"
+      ]
+    },
+    "audience": {
+      "type": "string",
+      "default": "all",
+      "enum": [
+        "all",
+        "delivered",
+        "inactive",
+        "abandoned",
+        "wilaya"
+      ],
+      "enumColors": [
+        "gray",
+        "green",
+        "yellow",
+        "pink",
+        "blue"
+      ]
+    },
+    "wilaya_code": {
+      "type": "string"
+    },
+    "wilaya_name": {
+      "type": "string"
+    },
+    "message_body": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "default": "running",
+      "enum": [
+        "draft",
+        "running",
+        "done"
+      ],
+      "enumColors": [
+        "gray",
+        "green",
+        "blue"
+      ]
+    },
+    "recipients_count": {
+      "type": "number",
+      "default": 0
+    },
+    "sent_count": {
+      "type": "number",
+      "default": 0
+    },
+    "created_by_name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "store_id",
+    "name"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "data.store_id": "{{user.data.store_id}}"
+    },
+    "update": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

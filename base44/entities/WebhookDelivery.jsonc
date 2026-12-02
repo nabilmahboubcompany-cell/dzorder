@@ -1,0 +1,106 @@
+{
+  "name": "WebhookDelivery",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "event": {
+      "type": "string"
+    },
+    "endpoint_url": {
+      "type": "string"
+    },
+    "payload": {
+      "type": "string"
+    },
+    "idempotency_key": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "retrying",
+        "delivered",
+        "failed"
+      ],
+      "default": "pending",
+      "enumColors": [
+        "gray",
+        "yellow",
+        "green",
+        "red"
+      ]
+    },
+    "attempt_count": {
+      "type": "number",
+      "default": 0
+    },
+    "max_attempts": {
+      "type": "number",
+      "default": 6
+    },
+    "next_attempt_at": {
+      "type": "string"
+    },
+    "last_http_status": {
+      "type": "number",
+      "default": 0
+    },
+    "last_error": {
+      "type": "string"
+    },
+    "response_excerpt": {
+      "type": "string"
+    },
+    "delivered_at": {
+      "type": "string"
+    },
+    "last_attempt_at": {
+      "type": "string"
+    },
+    "duration_ms": {
+      "type": "number",
+      "default": 0
+    },
+    "attempts": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "store_id",
+    "event",
+    "endpoint_url",
+    "payload",
+    "idempotency_key"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

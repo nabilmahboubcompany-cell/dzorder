@@ -1,0 +1,650 @@
+{
+  "name": "Store",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "logo_url": {
+      "type": "string"
+    },
+    "banner_url": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "secondary_phone": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "wilaya_code": {
+      "type": "string"
+    },
+    "wilaya_name": {
+      "type": "string"
+    },
+    "payment_methods": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "low_stock_threshold": {
+      "type": "number",
+      "default": 5
+    },
+    "inventory_tracking_enabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "is_published": {
+      "type": "boolean",
+      "default": true
+    },
+    "is_suspended": {
+      "type": "boolean",
+      "default": false
+    },
+    "whatsapp": {
+      "type": "string"
+    },
+    "facebook": {
+      "type": "string"
+    },
+    "instagram": {
+      "type": "string"
+    },
+    "plan_name": {
+      "type": "string"
+    },
+    "owner_name": {
+      "type": "string"
+    },
+    "default_delivery_fee": {
+      "type": "number",
+      "default": 500
+    },
+    "free_delivery_threshold": {
+      "type": "number",
+      "default": 0
+    },
+    "gift_product_id": {
+      "type": "string"
+    },
+    "gift_product_name": {
+      "type": "string"
+    },
+    "gift_threshold": {
+      "type": "number",
+      "default": 0
+    },
+    "default_language": {
+      "type": "string",
+      "default": "ar",
+      "enum": [
+        "ar",
+        "fr"
+      ],
+      "enumColors": [
+        "green",
+        "blue"
+      ]
+    },
+    "meta_pixel_id": {
+      "type": "string"
+    },
+    "tiktok_pixel_id": {
+      "type": "string"
+    },
+    "meta_capi_token": {
+      "type": "string",
+      "rls": {
+        "read": {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        "write": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "meta_conversion_event": {
+      "type": "string",
+      "default": "purchase",
+      "enum": [
+        "purchase",
+        "lead"
+      ],
+      "enumColors": [
+        "green",
+        "blue"
+      ]
+    },
+    "order_webhook_url": {
+      "type": "string"
+    },
+    "order_webhook_secret": {
+      "type": "string",
+      "rls": {
+        "read": {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        "write": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "shipping_policy": {
+      "type": "string"
+    },
+    "returns_policy": {
+      "type": "string"
+    },
+    "theme": {
+      "type": "string",
+      "default": "modern_minimal",
+      "enum": [
+        "modern_minimal",
+        "elegant_boutique",
+        "professional_commerce",
+        "dawn_classic",
+        "bold_editorial"
+      ],
+      "enumColors": [
+        "blue",
+        "pink",
+        "purple",
+        "gray",
+        "red"
+      ]
+    },
+    "template": {
+      "type": "string",
+      "default": "atelier",
+      "enum": [
+        "atelier",
+        "mono",
+        "nova",
+        "bloom",
+        "souq",
+        "pop",
+        "craft",
+        "impact",
+        "runway",
+        "express",
+        "aura",
+        "pulse",
+        "maison",
+        "fresh",
+        "techline"
+      ],
+      "enumColors": [
+        "gray",
+        "blue",
+        "purple",
+        "pink",
+        "green",
+        "yellow",
+        "red",
+        "green",
+        "red",
+        "gray",
+        "yellow",
+        "red",
+        "purple",
+        "green",
+        "blue"
+      ]
+    },
+    "primary_color": {
+      "type": "string"
+    },
+    "secondary_color": {
+      "type": "string"
+    },
+    "background_color": {
+      "type": "string"
+    },
+    "font_family": {
+      "type": "string",
+      "default": "plex",
+      "enum": [
+        "plex",
+        "tajawal",
+        "cairo",
+        "readex",
+        "almarai",
+        "rubik",
+        "kufi",
+        "amiri"
+      ],
+      "enumColors": [
+        "gray",
+        "blue",
+        "green",
+        "purple",
+        "yellow",
+        "pink",
+        "blue",
+        "gray"
+      ]
+    },
+    "card_layout": {
+      "type": "string",
+      "default": "grid",
+      "enum": [
+        "grid",
+        "list",
+        "showcase"
+      ],
+      "enumColors": [
+        "blue",
+        "green",
+        "purple"
+      ]
+    },
+    "header_style": {
+      "type": "string",
+      "default": "auto",
+      "enum": [
+        "auto",
+        "classic",
+        "centered",
+        "compact"
+      ],
+      "enumColors": [
+        "gray",
+        "blue",
+        "purple",
+        "green"
+      ]
+    },
+    "button_shape": {
+      "type": "string",
+      "default": "auto",
+      "enum": [
+        "auto",
+        "sharp",
+        "soft",
+        "pill"
+      ],
+      "enumColors": [
+        "gray",
+        "blue",
+        "purple",
+        "green"
+      ]
+    },
+    "corner_style": {
+      "type": "string",
+      "default": "auto",
+      "enum": [
+        "auto",
+        "sharp",
+        "crisp",
+        "soft",
+        "round"
+      ],
+      "enumColors": [
+        "gray",
+        "red",
+        "blue",
+        "green",
+        "purple"
+      ]
+    },
+    "section_spacing": {
+      "type": "string",
+      "default": "comfortable",
+      "enum": [
+        "compact",
+        "comfortable",
+        "spacious"
+      ],
+      "enumColors": [
+        "blue",
+        "green",
+        "yellow"
+      ]
+    },
+    "image_ratio": {
+      "type": "string",
+      "default": "auto",
+      "enum": [
+        "auto",
+        "square",
+        "portrait",
+        "landscape"
+      ],
+      "enumColors": [
+        "gray",
+        "blue",
+        "purple",
+        "green"
+      ]
+    },
+    "heading_scale": {
+      "type": "string",
+      "default": "medium",
+      "enum": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "enumColors": [
+        "blue",
+        "green",
+        "purple"
+      ]
+    },
+    "appearance": {
+      "type": "object",
+      "properties": {
+        "header_bg": {
+          "type": "string"
+        },
+        "header_text": {
+          "type": "string"
+        },
+        "footer_bg": {
+          "type": "string"
+        },
+        "footer_text": {
+          "type": "string"
+        },
+        "card": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "muted": {
+          "type": "string"
+        },
+        "heading_font": {
+          "type": "string",
+          "default": "auto",
+          "enum": [
+            "auto",
+            "plex",
+            "tajawal",
+            "cairo",
+            "readex",
+            "almarai",
+            "rubik",
+            "kufi",
+            "amiri"
+          ]
+        },
+        "grid_gap": {
+          "type": "string",
+          "default": "normal",
+          "enum": [
+            "tight",
+            "normal",
+            "loose"
+          ],
+          "enumColors": [
+            "blue",
+            "green",
+            "yellow"
+          ]
+        },
+        "content_width": {
+          "type": "string",
+          "default": "standard",
+          "enum": [
+            "narrow",
+            "standard",
+            "wide"
+          ],
+          "enumColors": [
+            "blue",
+            "green",
+            "purple"
+          ]
+        },
+        "header_shape": {
+          "type": "string",
+          "default": "auto",
+          "enum": [
+            "auto",
+            "solid",
+            "glass",
+            "floating",
+            "minimal"
+          ],
+          "enumColors": [
+            "gray",
+            "blue",
+            "purple",
+            "green",
+            "yellow"
+          ]
+        },
+        "footer_shape": {
+          "type": "string",
+          "default": "auto",
+          "enum": [
+            "auto",
+            "columns",
+            "centered",
+            "minimal"
+          ],
+          "enumColors": [
+            "gray",
+            "blue",
+            "green",
+            "yellow"
+          ]
+        }
+      }
+    },
+    "draft_appearance": {
+      "type": "object"
+    },
+    "checkout_mode": {
+      "type": "string",
+      "default": "cart",
+      "enum": [
+        "cart",
+        "direct"
+      ],
+      "enumColors": [
+        "blue",
+        "green"
+      ]
+    },
+    "quick_checkout_enabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "quantity_selector_enabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "nav_links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "product_form": {
+      "type": "object"
+    },
+    "announcement_text": {
+      "type": "string"
+    },
+    "announcement_enabled": {
+      "type": "boolean",
+      "default": false
+    },
+    "featured_product_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "draft_template": {
+      "type": "string"
+    },
+    "draft_theme": {
+      "type": "string"
+    },
+    "draft_primary_color": {
+      "type": "string"
+    },
+    "draft_secondary_color": {
+      "type": "string"
+    },
+    "draft_background_color": {
+      "type": "string"
+    },
+    "draft_font_family": {
+      "type": "string"
+    },
+    "draft_card_layout": {
+      "type": "string"
+    },
+    "draft_corner_style": {
+      "type": "string"
+    },
+    "draft_section_spacing": {
+      "type": "string"
+    },
+    "draft_image_ratio": {
+      "type": "string"
+    },
+    "draft_heading_scale": {
+      "type": "string"
+    },
+    "draft_featured_product_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "theme_updated_at": {
+      "type": "string"
+    },
+    "currency": {
+      "type": "string",
+      "default": "DZD",
+      "enum": [
+        "DZD",
+        "MAD",
+        "SAR",
+        "AED",
+        "USD",
+        "EUR"
+      ],
+      "enumColors": [
+        "green",
+        "blue",
+        "purple",
+        "yellow",
+        "gray",
+        "gray"
+      ]
+    },
+    "target_market": {
+      "type": "string",
+      "default": "DZ",
+      "enum": [
+        "DZ",
+        "MA",
+        "SA",
+        "AE",
+        "GCC",
+        "OTHER"
+      ],
+      "enumColors": [
+        "green",
+        "blue",
+        "purple",
+        "yellow",
+        "gray",
+        "gray"
+      ]
+    },
+    "acquisition_source": {
+      "type": "string",
+      "default": "other",
+      "enum": [
+        "facebook",
+        "instagram",
+        "google",
+        "tiktok",
+        "youtube",
+        "friend",
+        "event",
+        "other"
+      ]
+    },
+    "acquisition_source_other": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name",
+    "slug"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "created_by_id": "{{user.id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "created_by_id": "{{user.id}}"
+    },
+    "update": {
+      "$or": [
+        {
+          "created_by_id": "{{user.id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

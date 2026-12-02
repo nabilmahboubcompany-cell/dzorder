@@ -1,0 +1,121 @@
+{
+  "name": "AppConnection",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "app_key": {
+      "type": "string",
+      "enum": [
+        "shopify",
+        "woocommerce",
+        "youcan",
+        "google_sheets"
+      ],
+      "enumColors": [
+        "green",
+        "purple",
+        "blue",
+        "yellow"
+      ]
+    },
+    "name": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "default": "disabled",
+      "enum": [
+        "enabled",
+        "disabled"
+      ],
+      "enumColors": [
+        "green",
+        "gray"
+      ]
+    },
+    "scopes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "config": {
+      "type": "object"
+    },
+    "last_sync_at": {
+      "type": "string"
+    },
+    "last_status": {
+      "type": "string",
+      "default": "never",
+      "enum": [
+        "never",
+        "success",
+        "failed"
+      ],
+      "enumColors": [
+        "gray",
+        "green",
+        "red"
+      ]
+    },
+    "last_message": {
+      "type": "string"
+    },
+    "synced_products": {
+      "type": "number",
+      "default": 0
+    },
+    "sync_count": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "store_id",
+    "app_key"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "data.store_id": "{{user.data.store_id}}"
+    },
+    "update": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

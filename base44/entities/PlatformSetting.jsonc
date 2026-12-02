@@ -1,0 +1,78 @@
+{
+  "name": "PlatformSetting",
+  "type": "object",
+  "properties": {
+    "brand_name": {
+      "type": "string",
+      "default": "DzOrder"
+    },
+    "support_email": {
+      "type": "string"
+    },
+    "support_phone": {
+      "type": "string"
+    },
+    "whatsapp_number": {
+      "type": "string"
+    },
+    "manual_payment_account": {
+      "type": "string"
+    },
+    "whatsapp_webhook_url": {
+      "type": "string"
+    },
+    "invoice_seq": {
+      "type": "number",
+      "default": 0
+    },
+    "online_payments_enabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "currency": {
+      "type": "string",
+      "default": "DZD"
+    },
+    "default_language": {
+      "type": "string",
+      "default": "ar"
+    },
+    "trial_days": {
+      "type": "number",
+      "default": 7
+    },
+    "free_plan_enabled": {
+      "type": "boolean",
+      "default": false
+    },
+    "announcement": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "required": [],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

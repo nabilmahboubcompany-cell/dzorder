@@ -1,0 +1,137 @@
+{
+  "name": "PosSale",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "receipt_no": {
+      "type": "string"
+    },
+    "session_id": {
+      "type": "string"
+    },
+    "cashier_email": {
+      "type": "string"
+    },
+    "sold_at": {
+      "type": "string"
+    },
+    "subtotal": {
+      "type": "number",
+      "default": 0
+    },
+    "discount": {
+      "type": "number",
+      "default": 0
+    },
+    "total": {
+      "type": "number",
+      "default": 0
+    },
+    "paid": {
+      "type": "number",
+      "default": 0
+    },
+    "change": {
+      "type": "number",
+      "default": 0
+    },
+    "method": {
+      "type": "string",
+      "default": "cash",
+      "enum": [
+        "cash",
+        "card",
+        "credit"
+      ],
+      "enumColors": [
+        "green",
+        "blue",
+        "yellow"
+      ]
+    },
+    "customer_phone": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "default": "completed",
+      "enum": [
+        "completed",
+        "voided",
+        "refunded"
+      ],
+      "enumColors": [
+        "green",
+        "red",
+        "yellow"
+      ]
+    },
+    "void_reason": {
+      "type": "string"
+    },
+    "wallet_id": {
+      "type": "string"
+    },
+    "stock_location_id": {
+      "type": "string"
+    },
+    "idempotency_key": {
+      "type": "string"
+    },
+    "lines_count": {
+      "type": "number",
+      "default": 0
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "store_id",
+    "receipt_no",
+    "total"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "data.store_id": "{{user.data.store_id}}"
+    },
+    "update": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

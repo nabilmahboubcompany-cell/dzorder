@@ -1,0 +1,131 @@
+{
+  "name": "Notification",
+  "type": "object",
+  "properties": {
+    "store_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "message": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "default": "system",
+      "enum": [
+        "new_order",
+        "order_confirmed",
+        "order_cancelled",
+        "order_delivered",
+        "low_stock",
+        "out_of_stock",
+        "new_customer",
+        "subscription_expiring",
+        "subscription_expired",
+        "payment_verified",
+        "support_reply",
+        "team_invite",
+        "announcement",
+        "order",
+        "stock",
+        "subscription",
+        "system"
+      ],
+      "enumColors": [
+        "green",
+        "green",
+        "red",
+        "green",
+        "yellow",
+        "red",
+        "blue",
+        "purple",
+        "red",
+        "green",
+        "blue",
+        "purple",
+        "gray",
+        "green",
+        "yellow",
+        "purple",
+        "gray"
+      ]
+    },
+    "is_read": {
+      "type": "boolean",
+      "default": false
+    },
+    "link": {
+      "type": "string"
+    },
+    "recipient_email": {
+      "type": "string"
+    },
+    "event_key": {
+      "type": "string"
+    },
+    "email_status": {
+      "type": "string",
+      "enum": [
+        "sent",
+        "failed",
+        "skipped"
+      ],
+      "enumColors": [
+        "green",
+        "red",
+        "gray"
+      ]
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "store_id",
+    "title"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "data.store_id": "{{user.data.store_id}}"
+    },
+    "update": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "data.store_id": "{{user.data.store_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}
